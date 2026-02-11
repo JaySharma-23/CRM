@@ -36,4 +36,7 @@ public class AdminService {
 //        return PasswordUtil.checkPassword(password, admin.getPassword());
 
     }
+    public Admin getByUsername(String username) {
+        return dao.findByUsername(username);
+    }
 }

@@ -29,6 +29,19 @@
     <scope>provided</scope>
 </dependency>
 
+<!-- JSTL (REQUIRED for <c:forEach>) -->
+<dependency>
+    <groupId>javax.servlet</groupId>
+    <artifactId>jstl</artifactId>
+    <version>1.2</version>
+</dependency>
+
+<dependency>
+    <groupId>org.apache.httpcomponents</groupId>
+    <artifactId>httpclient</artifactId>
+    <version>4.5.14</version>
+</dependency>
+
 <!-- Hibernate Core -->
 <dependency>
     <groupId>org.hibernate</groupId>
@@ -55,6 +68,14 @@
     <artifactId>jbcrypt</artifactId>
     <version>0.4</version>
 </dependency>
+
+<!-- SMS TWILO-->
+<dependency>
+    <groupId>com.twilio.sdk</groupId>
+    <artifactId>twilio</artifactId>
+    <version>9.14.0</version>
+</dependency>
+
 
   </dependencies>
 </project>

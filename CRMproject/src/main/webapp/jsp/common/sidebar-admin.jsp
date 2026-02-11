@@ -143,6 +143,11 @@
         <a href="<%=request.getContextPath()%>/admin/tasks">Tasks</a>
         <a href="<%=request.getContextPath()%>/admin/events">Events</a>
         <a href="<%=request.getContextPath()%>/admin/reports?type=students">Reports</a>
+    	<a href="<%=request.getContextPath()%>/sms" >SMS</a>
+		<a href="${pageContext.request.contextPath}/profile-settings">
+    Profile Settings
+</a>
+		
     </div>
 
     <div class="logout">

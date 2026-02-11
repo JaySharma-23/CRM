@@ -22,5 +22,43 @@
     <url-pattern>/logout</url-pattern>
 </servlet-mapping>
 
+<!-- ================= SMS MODULE ================= -->
+
+<servlet>
+    <servlet-name>SmsPageServlet</servlet-name>
+    <servlet-class>
+        com.company.crm.controller.sms.SmsPageServlet
+    </servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SmsPageServlet</servlet-name>
+    <url-pattern>/sms</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>LoadContactsServlet</servlet-name>
+    <servlet-class>
+        com.company.crm.controller.sms.LoadContactsServlet
+    </servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>LoadContactsServlet</servlet-name>
+    <url-pattern>/LoadContactsServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>SendSmsServlet</servlet-name>
+    <servlet-class>
+        com.company.crm.controller.sms.SendSmsServlet
+    </servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SendSmsServlet</servlet-name>
+    <url-pattern>/send-sms</url-pattern>
+</servlet-mapping>
+
 </web-app>
 

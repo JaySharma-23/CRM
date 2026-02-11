@@ -187,6 +187,7 @@
         <a href="<%=request.getContextPath()%>/counsellor/enquiries">My Enquiries</a>
         <a href="<%=request.getContextPath()%>/counsellor/tasks">My Tasks</a>
         <a href="<%=request.getContextPath()%>/counsellor/events">Events</a>
+        <a href="${pageContext.request.contextPath}/profile-settings">profile settings</a>
         <a href="<%=request.getContextPath()%>/logout">Logout</a>
     </div>
 

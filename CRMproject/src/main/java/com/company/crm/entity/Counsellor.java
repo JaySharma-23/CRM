@@ -49,6 +49,8 @@ public class Counsellor {
 
     @Column(nullable = false)
     private String password;
+    
+    private String profileImage;
 
     // getters & setters
     public int getId() {
@@ -74,4 +76,13 @@ public class Counsellor {
     public void setPassword(String password) {
         this.password = password;
     }
+
+	public String getProfileImage() {
+		return profileImage;
+	}
+
+	public void setProfileImage(String profileImage) {
+		this.profileImage = profileImage;
+	}
+    
 }

@@ -63,4 +63,10 @@ public class StudentDAO {
         session.close();
         return list;
     }
+    public Student findById(int id) {
+        Session session = HibernateUtil.getSessionFactory().openSession();
+        Student student = session.get(Student.class, id);
+        session.close();
+        return student;
+    }
 }

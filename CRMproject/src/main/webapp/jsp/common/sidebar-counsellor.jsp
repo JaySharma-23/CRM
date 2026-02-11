@@ -88,7 +88,10 @@
                 Events
             </a>
         </li>
-
+<li><a href="${pageContext.request.contextPath}/profile-settings">
+    Profile Settings
+</a>
+</li>
         <li class="logout">
             <%-- <a href="<%=request.getContextPath()%>/logout"> --%>
             <a href="<%=request.getContextPath()%>/logout">Logout</a>

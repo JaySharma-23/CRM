@@ -33,8 +33,9 @@
         <mapping class="com.company.crm.entity.Counsellor"/>
         <mapping class="com.company.crm.entity.Event"/>
         <mapping class="com.company.crm.entity.Batch"/>
-        
-        
-
+        <mapping class="com.company.crm.entity.SmsTemplate"/>
+        <mapping class="com.company.crm.entity.Sms_Logs"/>
+		<mapping class="com.company.crm.entity.Profiledetails"/>
+		
     </session-factory>
 </hibernate-configuration>
